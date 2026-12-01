@@ -692,9 +692,38 @@
         ]
       },
       {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "items": [
+          {
+            "id": "cert4",
+            "title": "Microsoft Azure Fundamentals (AZ-900)",
+            "details": "",
+            "certId": "",
+            "file": "/Certifications/Microsoft Certified Cloud Fundamentals.jpg",
+            "category": "Cloud & DevOps"
+          },
+          {
+            "id": "certifications_1790486478835_3leky",
+            "title": "Microsoft Azure AI Fundamentals (AI-900)",
+            "details": "",
+            "certId": "",
+            "file": "/Certifications/Microsoft Certified AI Fundamentals.jpg",
+            "category": "Cloud, AI"
+          }
+        ]
+      },
+      {
         "id": "google",
         "name": "Google",
         "items": [
+          {
+            "title": "Gemini Certified Student (University)",
+            "details": "",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1yyfvdwmOJFxoGA-6z7qdKIDhaDwB-gXS/view?usp=drive_link",
+            "id": "certifications_categories_1_items_1796108376249_inms5"
+          },
           {
             "title": "Gemini Certified Faculty",
             "details": "",
@@ -724,28 +753,6 @@
             "certId": "",
             "file": "/Certifications/Google Certified Educator Level 2.pdf",
             "category": "Teaching & Academic"
-          }
-        ]
-      },
-      {
-        "id": "microsoft",
-        "name": "Microsoft",
-        "items": [
-          {
-            "id": "cert4",
-            "title": "Microsoft Azure Fundamentals (AZ-900)",
-            "details": "",
-            "certId": "",
-            "file": "/Certifications/Microsoft Certified Cloud Fundamentals.jpg",
-            "category": "Cloud & DevOps"
-          },
-          {
-            "id": "certifications_1790486478835_3leky",
-            "title": "Microsoft Azure AI Fundamentals (AI-900)",
-            "details": "",
-            "certId": "",
-            "file": "/Certifications/Microsoft Certified AI Fundamentals.jpg",
-            "category": "Cloud, AI"
           }
         ]
       },
