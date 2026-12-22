@@ -1165,6 +1165,14 @@
         "name": "Technical Expert Talks",
         "items": [
           {
+            "title": "Cyber Security Analytics using AI and Cloud",
+            "venue": "APSIT, Thane",
+            "type": "Resource Person",
+            "year": "2024",
+            "file": "https://drive.google.com/file/d/1Rob8yahIo5clVZ3t6RjNH1EPR6H4gb6h/view?usp=drive_link",
+            "id": "invitedTalks_categories_2_items_1797917428849_2psdb"
+          },
+          {
             "title": "Cloud Computing, DevOps and Intelligent Application Deployment",
             "venue": "RAIT- DY Patil University sponsored by ACM Student Chapter ",
             "type": "Resource Person at Winter Internship Programme 2026-27",
@@ -1177,7 +1185,8 @@
             "venue": "APSIT, Thane",
             "type": "Expert Talk",
             "year": "2026",
-            "id": "invitedTalks_categories_1_items_1791354516464_l2fc6"
+            "id": "invitedTalks_categories_1_items_1791354516464_l2fc6",
+            "file": "https://drive.google.com/file/d/12T9zKXh-x7sdRxcX7EwnquvQ6rMyJIR8/view?usp=drive_link"
           },
           {
             "id": "talk2",
