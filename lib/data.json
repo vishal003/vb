@@ -10,7 +10,7 @@
     "photo": "https://drive.google.com/file/d/1l-h8Zy6VWyEYGLd29_NLuqvJHsc2P-QD/view?usp=sharing",
     "email": "vishalbadgujar4@gmail.com",
     "phone": "+91 7709933639",
-    "address": "D-204, Mahaveer Nagari-1 CHS, Khadakpada, Kalyan West, Maharashtra, India",
+    "address": "Mumbai , Maharashtra, India",
     "institutionAddress": "A.P. Shah Institute of Technology, Thane, Mumbai University, India",
     "languages": [
       "English",
@@ -22,7 +22,7 @@
     "objective": "To utilize my technical knowledge and expertise in the field of Computer Engineering and allied streams wherein I can explore new opportunities in research and development.",
     "teachingStatementLink": "",
     "researchStatementLink": "",
-    "cvLink": "",
+    "cvLink": "https://drive.google.com/file/d/12MHDcdpEjvT8eKCKhDadwsrBdXhMEmUd/view?usp=drive_link",
     "typingTexts": [
       "Assistant Professor (PhD)",
       "IEEE Senior Member",
@@ -97,8 +97,8 @@
     }
   ],
   "stats": {
-    "publications": 24,
-    "citations": 210,
+    "publications": 26,
+    "citations": 220,
     "hIndex": 6,
     "i10Index": 5,
     "yearsExperience": 11,
@@ -692,28 +692,6 @@
         ]
       },
       {
-        "id": "oracle",
-        "name": "Oracle",
-        "items": [
-          {
-            "id": "cert2",
-            "title": "Oracle Cloud Infrastructure Architect Associate",
-            "details": "",
-            "certId": "",
-            "file": "/Certifications/Oracle Cloud Infrastructure 2023 Certified Architect Associate.pdf",
-            "category": "Cloud & DevOps"
-          },
-          {
-            "id": "cert3",
-            "title": "Oracle Cloud Infrastructure Foundations",
-            "details": "",
-            "certId": "",
-            "file": "/Certifications/Oracle Cloud Infrastructure 2023 Certified Foundations Associate.pdf",
-            "category": "Cloud & DevOps"
-          }
-        ]
-      },
-      {
         "id": "microsoft",
         "name": "Microsoft",
         "items": [
@@ -740,6 +718,34 @@
         "name": "Google",
         "items": [
           {
+            "title": "Google Trainer Skills Assessment",
+            "details": "",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1FTUUh8j-2Aql3mY4qBjf-KYomgzx3V6L/view?usp=drive_link",
+            "id": "certifications_categories_2_items_1796114136852_czje6"
+          },
+          {
+            "title": "Gemini Certified Student (University)",
+            "details": "",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1yyfvdwmOJFxoGA-6z7qdKIDhaDwB-gXS/view?usp=drive_link",
+            "id": "certifications_categories_1_items_1796108376249_inms5"
+          },
+          {
+            "title": "Gemini Certified Faculty",
+            "details": "",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1jRebI8Gew2f2tzhnvvUM4ft74tl74J-1/view?usp=drive_link",
+            "id": "certifications_categories_3_items_1795451304348_ih90g"
+          },
+          {
+            "title": "Gemini Certified Educator",
+            "details": "",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1SpfaS44eeyDCnzODkijdUhijBEZS0gzx/view?usp=drive_link",
+            "id": "certifications_categories_3_items_1795451239769_0ns1b"
+          },
+          {
             "id": "cert9",
             "title": "Google Certified Educator Level 1",
             "details": "",
@@ -758,6 +764,28 @@
         ]
       },
       {
+        "id": "oracle",
+        "name": "Oracle",
+        "items": [
+          {
+            "id": "cert2",
+            "title": "Oracle Cloud Infrastructure Architect Associate",
+            "details": "",
+            "certId": "",
+            "file": "/Certifications/Oracle Cloud Infrastructure 2023 Certified Architect Associate.pdf",
+            "category": "Cloud & DevOps"
+          },
+          {
+            "id": "cert3",
+            "title": "Oracle Cloud Infrastructure Foundations",
+            "details": "",
+            "certId": "",
+            "file": "/Certifications/Oracle Cloud Infrastructure 2023 Certified Foundations Associate.pdf",
+            "category": "Cloud & DevOps"
+          }
+        ]
+      },
+      {
         "id": "icsi",
         "name": "ICSI",
         "items": [
@@ -766,7 +794,7 @@
             "title": "ICSI Certified Network Security Specialist",
             "details": "",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1jKX8le1iYN9TBoBpoyGWI_q2bi4wDLZv/view?usp=drive_link",
             "category": "Cyber Security"
           }
         ]
@@ -842,6 +870,13 @@
         "name": "NPTEL / IIT",
         "items": [
           {
+            "title": "SWAYAM-NPTEL Elite Silver Certifications In Cyber Security & Privacy",
+            "details": "SWAYAM-NPTEL Topper 5%",
+            "certId": "",
+            "file": "https://drive.google.com/file/d/1XP9FmX6T2z4UKMSU9q-XujvodK6R8Mj3/view?usp=drive_link",
+            "id": "certifications_categories_8_items_1795451487944_2tdq5"
+          },
+          {
             "details": "SWAYAM-NPTEL, IIT Madras",
             "certId": "",
             "category": "",
@@ -854,7 +889,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Cloud Computing",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1iNuCZVXpyNNhb63JKzErY_RkkL5eZqsm/view?usp=drive_link",
             "category": "Teaching & Academic"
           },
           {
@@ -862,7 +897,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Big Data Computing",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1urr9x4KB9mpO3OJwDxHX9zKYzdLtW13W/view?usp=drive_link",
             "category": "Teaching & Academic"
           },
           {
@@ -870,7 +905,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Roadmap for Patent Creation",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1rCN5EpCOcF4uBr5bUQHmoTJSR1JjEi5I/view?usp=drive_link",
             "category": "Teaching & Academic"
           },
           {
@@ -878,7 +913,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Foundation of Cloud IoT Edge ML",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1kEQee8Zax1Nuv-HY3reQ1j5cV5aVN8X2/view?usp=drive_link",
             "category": "Teaching & Academic"
           },
           {
@@ -886,7 +921,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Ethical Hacking",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1eEgukcWwytYnzjA8psMtN19eJcx-fUfd/view?usp=drive_link",
             "category": "Teaching & Academic"
           },
           {
@@ -894,7 +929,7 @@
             "title": "SWAYAM-NPTEL Elite Certifications In Accreditation and Outcome Based Learning",
             "details": "SWAYAM-NPTEL",
             "certId": "",
-            "file": "",
+            "file": "https://drive.google.com/file/d/1dfr-UE26gDdnHroEHavprKrJMFG_2duv/view?usp=drive_link",
             "category": "Teaching & Academic"
           }
         ]
@@ -1059,21 +1094,70 @@
   "invitedTalks": {
     "categories": [
       {
-        "id": "fdps",
-        "name": "FDPs",
+        "id": "cat_1795455565004_ug3pe",
+        "name": "Invites / Appreciations",
         "items": [
+          {
+            "title": "Session Chair @ 4th International Conference on Sustainability Innovations in Computing and Engineering (ICSICE-2026)",
+            "venue": "PVPPCOE, SION",
+            "type": "International Conference",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1h_ILv8MxVZkjm9NndmTeteLwN6F-mf1f/view?usp=drive_link",
+            "id": "invitedTalks_categories_0_items_1795456346435_ad06v"
+          },
+          {
+            "title": "Session Chair @ GlobalTech Convergence 2026 International Conference",
+            "venue": "Datta Meghe College of Engineering, Airoli",
+            "type": "International Conference",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1nj2HL3V4NIOPv8XCypX7S8xFGenl9H8q/view?usp=drive_link",
+            "id": "invitedTalks_categories_0_items_1795456172372_wz98u"
+          },
+          {
+            "title": "Session Chair @ ICETCI 2026 2nd Springer International Conference ",
+            "venue": "Nashik",
+            "type": "Springer International Conference",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1G2Uu1DLEanLox1_QHn4E7ThpdPNpWzuw/view?usp=drive_link",
+            "id": "invitedTalks_categories_0_items_1795456001167_11t28"
+          },
+          {
+            "title": "Judge at National Level Event ProtoTech 2026",
+            "venue": "PVPPCOE, Sion",
+            "type": "National Level Event",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1K1GAlKYQ-7Qcn_43mv5iLW4xMDVA6Vyg/view?usp=drive_link",
+            "id": "invitedTalks_categories_0_items_1795455859553_4v7gh"
+          }
+        ]
+      },
+      {
+        "id": "fdps",
+        "name": "FDPs / STTPs",
+        "items": [
+          {
+            "title": "National Level STTP on CloudOps Unleashed : Scaling Applications Through DevOps and Cloud",
+            "venue": "Vidyalankar Polytechnic",
+            "type": "ISTE National Level STTP",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1-Nx3sfQQ1ZNrZgNS4EhUQCSOI-fi8YAq/view?usp=drive_link",
+            "id": "invitedTalks_categories_0_items_1795454043295_0fafg"
+          },
           {
             "title": "Modern Application Lifecycle: From Architecture to Cloud Deployment",
             "venue": "APSIT, Thane",
             "type": "ISTE & IEEE Approved FDP",
             "year": "2026",
-            "id": "invitedTalks_categories_0_items_1791354077953_c1ifu"
+            "id": "invitedTalks_categories_0_items_1791354077953_c1ifu",
+            "file": "https://drive.google.com/file/d/1BVSRe0HRUCQwoTBkuwFYLwRZdPdy_vzn/view?usp=drive_link"
           },
           {
             "id": "talk1",
             "title": "Deployment and Workflow Automation",
             "venue": "CRCE Bandra",
-            "type": "ISTE Approved STTP"
+            "type": "ISTE Approved STTP",
+            "file": "https://drive.google.com/file/d/1cTEo0jJ1xSN4eiGTklcBp3wpQ8d8vxD5/view?usp=drive_link",
+            "year": "2026"
           }
         ]
       },
@@ -1082,25 +1166,44 @@
         "name": "Technical Expert Talks",
         "items": [
           {
-            "title": "LaTeX",
+            "title": "Cyber Security Analytics using AI and Cloud",
+            "venue": "APSIT, Thane",
+            "type": "Resource Person",
+            "year": "2024",
+            "file": "https://drive.google.com/file/d/1Rob8yahIo5clVZ3t6RjNH1EPR6H4gb6h/view?usp=drive_link",
+            "id": "invitedTalks_categories_2_items_1797917428849_2psdb"
+          },
+          {
+            "title": "Cloud Computing, DevOps and Intelligent Application Deployment",
+            "venue": "RAIT- DY Patil University sponsored by ACM Student Chapter ",
+            "type": "Resource Person at Winter Internship Programme 2026-27",
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1c5aIjUltbRQsOg7Ue5pfYYhN-SbDN7Ih/view?usp=drive_link",
+            "id": "invitedTalks_categories_2_items_1796657035176_fo8ya"
+          },
+          {
+            "title": "Hands-on Session on LaTeX",
             "venue": "APSIT, Thane",
             "type": "Expert Talk",
             "year": "2026",
-            "id": "invitedTalks_categories_1_items_1791354516464_l2fc6"
+            "id": "invitedTalks_categories_1_items_1791354516464_l2fc6",
+            "file": "https://drive.google.com/file/d/12T9zKXh-x7sdRxcX7EwnquvQ6rMyJIR8/view?usp=drive_link"
           },
           {
             "id": "talk2",
             "title": "Strategic Mapping of Engineering Projects to SDG Using Emerging Approaches",
             "venue": "PVPPCOE, Sion",
             "type": "Expert Talk",
-            "year": "2026"
+            "year": "2026",
+            "file": "https://drive.google.com/file/d/1AZibnPprytwr6EUr1yYS0h6vC4U1BUtW/view?usp=drive_link"
           },
           {
             "id": "talk3",
             "title": "Cloud Security and Career Opportunities in Cloud Computing",
             "venue": "VIT Pune ",
             "type": "CSI Pune Chapter Approved",
-            "year": "Oct 2024"
+            "year": "Oct 2024",
+            "file": "https://drive.google.com/file/d/1OjXGZIq2RKC2wq930telFSjiRmLwYDOZ/view?usp=drive_link"
           }
         ]
       }
@@ -1182,7 +1285,7 @@
     {
       "id": "gal1",
       "src": "/images/gallery/img1.png",
-      "caption": "NCCDMCE ETC 2026 — Conference Recognition",
+      "caption": "NCCDMCE ETC 2026 — ",
       "category": "Conference"
     },
     {
@@ -1419,6 +1522,21 @@
     }
   ],
   "badges": [
+    {
+      "src": "https://drive.google.com/file/d/1-bjNuCo2fzh5EqDwS7ypmVpfTSXP2Wd8/view?usp=drive_link",
+      "title": "",
+      "id": "badges_1796109571375_sgzfj"
+    },
+    {
+      "src": "https://drive.google.com/file/d/1b7JWtn82jxXhoRWAD0Spb8zUtOiEbKaN/view?usp=drive_link",
+      "title": "",
+      "id": "badges_1795451399292_6zr0k"
+    },
+    {
+      "src": "https://drive.google.com/file/d/1iwBImINQLmugn8u8tVeXGhTq2A9N7CFQ/view?usp=drive_link",
+      "title": "",
+      "id": "badges_1795451341089_sxyjz"
+    },
     {
       "id": "badge1",
       "src": "/Badges/1597434413295.jpg",
@@ -1738,7 +1856,7 @@
         "items": [
           {
             "id": "inst1",
-            "title": "IEEE Senior Member"
+            "title": "IT Departmenta R & D Coordinator"
           },
           {
             "id": "inst2",
@@ -1746,11 +1864,7 @@
           },
           {
             "id": "inst3",
-            "title": "NBA Accreditation Criteria 7 Incharge"
-          },
-          {
-            "id": "inst4",
-            "title": "NPTEL Local Chapter SPOC"
+            "title": "NBA Accreditation Institute Criterion 7 Incharge"
           },
           {
             "id": "inst5",
@@ -1758,7 +1872,7 @@
           },
           {
             "id": "inst6",
-            "title": "Faculty coordinator for DevOps Club and APSIT Red Hat Academy"
+            "title": "Instructor @ APSIT Redhat Academy"
           },
           {
             "id": "inst7",
@@ -1927,5 +2041,24 @@
     "ctaDescription": "Colleges, universities, research groups, and industry partners can connect for workshops, guest lectures, FDPs, collaborative research, and student mentoring programs.",
     "ctaButtonText": "Discuss a Collaboration"
   },
-  "recentNews": []
+  "recentNews": [
+    {
+      "title": "Dr. Vishal Badgujar’s Research Achievement Featured in the Newspaper",
+      "description": "Dr. Vishal Sahebrao Badgujar’s doctoral achievement has been featured in a regional Marathi newspaper.\nThe article highlights his Ph.D. in Computer Engineering and his research contributions.\nHis work emphasizes artificial intelligence, open-source technologies, and cybersecurity.\nThis recognition celebrates his academic excellence and dedication to technological innovation.",
+      "image": "https://drive.google.com/file/d/1N3TdbBxFXAx4dSULT9D2kbGM6bicNWYm/view?usp=drive_link",
+      "id": "recentNews_1792407470851_1ovm8"
+    },
+    {
+      "title": "Dr. Vishal Badgujar Receives Doctoral Degree for Research in AI and Cybersecurity",
+      "description": "Dr. Vishal Badgujar has been awarded a doctoral degree for his research in Computer Engineering.\nHis research explores AI-based open-source systems and identifies potential security vulnerabilities.\nThe study highlights practical applications in cybersecurity, industry, and educational research.\nHis accomplishment serves as an inspiration for students and aspiring researchers.",
+      "image": "https://drive.google.com/file/d/1R0FWZzftHFK3sZmPm3cGZPgM2Y0_UMXp/view?usp=drive_link",
+      "id": "recentNews_1792407343297_vfqwg"
+    },
+    {
+      "title": "Dr. Vishal Sahebrao Badgujar Awarded Ph.D. in Computer Engineering",
+      "description": "Dr. Vishal Sahebrao Badgujar has successfully earned his Ph.D. in Computer Engineering from the University of Mumbai.\nHis research focuses on AI-driven systems and the security analysis of open-source software.\nHis work contributes to advancements in cybersecurity, industrial applications, and academic research.\nThis achievement marks an important milestone in his academic and research career.",
+      "image": "https://drive.google.com/file/d/1N_-ttFyyQhwHU_UM3RGtJujcrIFEamWr/view?usp=drive_link",
+      "id": "recentNews_1792407092526_n03am"
+    }
+  ]
 }
