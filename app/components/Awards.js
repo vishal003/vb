@@ -1,6 +1,17 @@
 'use client';
 import { useData, sectionHeading } from './DataProvider';
 import { useEffect, useRef, useState } from 'react';
+import FileViewer from './FileViewer';
+
+const DocIcon = (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+    <polyline points="14 2 14 8 20 8"></polyline>
+    <line x1="16" y1="13" x2="8" y2="13"></line>
+    <line x1="16" y1="17" x2="8" y2="17"></line>
+    <polyline points="10 9 9 9 8 9"></polyline>
+  </svg>
+);
 
 function Reveal({ children, delay = 0 }) {
   const ref = useRef(null);
@@ -31,6 +42,24 @@ function getAwardIcon(title, org) {
 export default function Awards() {
   const d = useData();
   const [activeTab, setActiveTab] = useState('awards');
+  const [viewing, setViewing] = useState(null);
+
+  const renderCertBtn = (item, label = 'View Certificate →') => {
+    const pdf = (item.pdf || item.file || '').trim();
+    if (!pdf) return null;
+    return (
+      <div className="doc-btn-row">
+        <button
+          type="button"
+          className="btn-doc-view"
+          onClick={() => setViewing({ file: pdf, title: item.title, type: 'pdf' })}
+        >
+          {DocIcon}
+          {label}
+        </button>
+      </div>
+    );
+  };
 
   const renderTabContent = () => {
     switch (activeTab) {
@@ -56,6 +85,7 @@ export default function Awards() {
                     </p>
                     {aw.year && <span className="award-structured-year">{aw.year}</span>}
                     {aw.description && <p className="award-structured-desc">{aw.description}</p>}
+                    {renderCertBtn(aw)}
                   </div>
                 </div>
               </Reveal>
@@ -84,6 +114,7 @@ export default function Awards() {
                     </p>
                     {rec.year && <span className="award-structured-year">{rec.year}</span>}
                     {rec.description && <p className="award-structured-desc">{rec.description}</p>}
+                    {renderCertBtn(rec)}
                   </div>
                 </div>
               </Reveal>
@@ -108,6 +139,7 @@ export default function Awards() {
                     {fp.funder}
                   </p>
                   <p className="funded-project-desc">{fp.description}</p>
+                  {renderCertBtn(fp, 'View Document →')}
                 </div>
               </Reveal>
             ))}
@@ -203,6 +235,15 @@ export default function Awards() {
         {renderTabContent()}
 
       </div>
+
+      {viewing && (
+        <FileViewer
+          file={viewing.file}
+          title={viewing.title}
+          type={viewing.type}
+          onClose={() => setViewing(null)}
+        />
+      )}
     </section>
   );
 }

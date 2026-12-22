@@ -82,6 +82,9 @@ export default function Gallery() {
                     <line x1="8" y1="11" x2="14" y2="11" />
                   </svg>
                 </div>
+                {img.caption && (
+                  <div className="gallery-item-caption-text">{img.caption}</div>
+                )}
               </div>
             </div>
           </Reveal>

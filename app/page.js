@@ -12,6 +12,7 @@ import Publications from './components/Publications';
 import Patents from './components/Patents';
 import Awards from './components/Awards';
 import Associations from './components/Associations';
+import Collaborations from './components/Collaborations';
 import InvitedTalks from './components/InvitedTalks';
 import Gallery from './components/Gallery';
 import Contact from './components/Contact';
@@ -33,6 +34,7 @@ const SECTIONS = [
   { id: 'patents', label: 'Intellectual Property', icon: Icons.patent },
   { id: 'awards', label: 'Awards & Recognition', icon: Icons.award },
   { id: 'associations', label: 'Associations', icon: Icons.handshake },
+  { id: 'collaborations', label: 'Collaborations', icon: Icons.globe },
   { id: 'activities', label: 'Professional Activities', icon: Icons.briefcase },
   { id: 'invitedTalks', label: 'Invited Talks', icon: Icons.award },
   { id: 'recentNews', label: 'Recent News', icon: Icons.news },
@@ -113,6 +115,7 @@ export default function Home() {
         <div id="patents"><Patents /></div>
         <div id="awards"><Awards /></div>
         <div id="associations"><Associations /></div>
+        <div id="collaborations"><Collaborations /></div>
         <div id="activities"><ProfessionalActivities /></div>
         <div id="invitedTalks"><InvitedTalks /></div>
         <div id="recentNews"><RecentNews /></div>

@@ -1324,6 +1324,10 @@
       "label": "Associations",
       "heading": "Associations & Memberships"
     },
+    "collaborations": {
+      "label": "Collaborations",
+      "heading": "Collaborations"
+    },
     "activities": {
       "label": "Professional Activities",
       "heading": "Professional Activities"
@@ -1848,5 +1852,80 @@
       "color": "#0077B6"
     }
   ],
+  "collaborations": {
+    "headline": "Building stronger connections between academia, research and industry",
+    "subtitle": "Dr. Vishal Sahebrao Badgujar actively collaborates with academic institutions, universities, professional bodies, and industry ecosystems to advance engineering education, research, and student innovation.",
+    "institutions": [
+      {
+        "id": "col1",
+        "name": "A.P. Shah Institute of Technology (APSIT), Thane",
+        "role": "Assistant Professor (IT Dept.), Red Hat Academy Coordinator, DevOps Club & NPTEL Local Chapter SPOC"
+      },
+      {
+        "id": "col2",
+        "name": "University of Mumbai",
+        "role": "Paper Setter, External Examiner & Evaluator, and Avishkar Research Project Mentor"
+      },
+      {
+        "id": "col3",
+        "name": "Fr. Conceicao Rodrigues College of Engineering (CRCE), Bandra",
+        "role": "Invited Speaker — ISTE Approved STTP on Deployment & Workflow Automation"
+      },
+      {
+        "id": "col4",
+        "name": "Vidyalankar Institute of Technology (VIT), Pune",
+        "role": "Expert Talk — CSI Pune Chapter Approved Session on Cloud Security & Careers"
+      },
+      {
+        "id": "col5",
+        "name": "Padmabhushan Vasantdada Patil Pratishthan's College of Engineering (PVPPCOE), Sion",
+        "role": "Former Assistant Professor & Invited Expert Speaker on SDG Project Mapping"
+      },
+      {
+        "id": "col6",
+        "name": "Vishwakarma University, Pune",
+        "role": "Former Assistant Professor — Department of Computer Engineering"
+      },
+      {
+        "id": "col7",
+        "name": "Red Hat Academy & Blue Prism / EduSkills",
+        "role": "Certified Program Educator, Learning Community Ambassador & RPA Educator"
+      },
+      {
+        "id": "col8",
+        "name": "NPTEL / IIT Madras (Ministry of Education, Govt. of India)",
+        "role": "Technical Reviewer & Translator — STAR QC Awardee"
+      }
+    ],
+    "areas": [
+      {
+        "id": "area1",
+        "title": "AI, Machine Learning & Cyber Security Workshops"
+      },
+      {
+        "id": "area2",
+        "title": "Faculty Development Programs (FDPs) & STTPs"
+      },
+      {
+        "id": "area3",
+        "title": "Cloud Computing, DevOps & Red Hat Academy Training"
+      },
+      {
+        "id": "area4",
+        "title": "Joint Research, Publications & Patent Guidance"
+      },
+      {
+        "id": "area5",
+        "title": "UG Project Mentoring & Hackathon Evaluation"
+      },
+      {
+        "id": "area6",
+        "title": "Guest Lectures, Expert Talks & Curriculum Advisory"
+      }
+    ],
+    "ctaTitle": "Partner with Dr. Vishal Sahebrao Badgujar",
+    "ctaDescription": "Colleges, universities, research groups, and industry partners can connect for workshops, guest lectures, FDPs, collaborative research, and student mentoring programs.",
+    "ctaButtonText": "Discuss a Collaboration"
+  },
   "recentNews": []
 }

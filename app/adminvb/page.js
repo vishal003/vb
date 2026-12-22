@@ -287,6 +287,7 @@ export default function AdminPanel() {
     { key: 'copyrights', label: '©️ Copyrights' },
     { key: 'awards', label: '🏆 Awards' },
     { key: 'associations', label: '🤝 Associations' },
+    { key: 'collaborations', label: '🌐 Collaborations' },
     { key: 'activities', label: '🧩 Professional Activities' },
     { key: 'talks', label: '🎤 Invited Talks' },
     { key: 'gallery', label: '🖼️ Gallery' },
@@ -652,13 +653,16 @@ export default function AdminPanel() {
         {activeTab === 'patents' && (
           <>
             <h3>📋 Patents</h3>
+            <p>You can attach optional documentation as a PDF link and/or an image link (Google Drive share link or local /path). Set Drive files to "Anyone with the link can view".</p>
             {renderArrayEditor('patents', data.patents, [
               { key: 'title', label: 'Title' },
               { key: 'number', label: 'Application Number' },
               { key: 'status', label: 'Status' },
               { key: 'year', label: 'Year' },
               { key: 'inventors', label: 'Inventors' },
-            ], { title: '', number: '', status: 'Published', year: '', inventors: '' })}
+              { key: 'pdf', label: 'Documentation PDF Link (Google Drive or /path, optional)', type: 'file' },
+              { key: 'image', label: 'Documentation Image Link (Google Drive or /path, optional)', type: 'file' },
+            ], { title: '', number: '', status: 'Published', year: '', inventors: '', pdf: '', image: '' })}
           </>
         )}
 
@@ -666,11 +670,14 @@ export default function AdminPanel() {
         {activeTab === 'copyrights' && (
           <>
             <h3>©️ Copyrights</h3>
+            <p>You can attach optional documentation as a PDF link and/or an image link (Google Drive share link or local /path). Set Drive files to "Anyone with the link can view".</p>
             {renderArrayEditor('copyrights', data.copyrights, [
               { key: 'title', label: 'Title' },
               { key: 'regNo', label: 'Registration No.' },
               { key: 'date', label: 'Date' },
-            ], { title: '', regNo: '', date: '' })}
+              { key: 'pdf', label: 'Documentation PDF Link (Google Drive or /path, optional)', type: 'file' },
+              { key: 'image', label: 'Documentation Image Link (Google Drive or /path, optional)', type: 'file' },
+            ], { title: '', regNo: '', date: '', pdf: '', image: '' })}
           </>
         )}
 
@@ -678,13 +685,15 @@ export default function AdminPanel() {
         {activeTab === 'awards' && (
           <>
             <h3>🏆 Awards & Recognition</h3>
+            <p>You can add an optional PDF/certificate link (Google Drive share link or local /path) to any award, recognition, or funded project.</p>
             <h4 style={{ color: '#e8b84d', margin: '16px 0 16px' }}>Awards ({data.awards.length})</h4>
             {renderArrayEditor('awards', data.awards, [
               { key: 'title', label: 'Award Title' },
               { key: 'organization', label: 'Organization' },
               { key: 'year', label: 'Year' },
               { key: 'description', label: 'Description', type: 'textarea' },
-            ], { title: '', organization: '', year: '', description: '' })}
+              { key: 'pdf', label: 'Certificate / PDF Link (Google Drive or /path, optional)', type: 'file' },
+            ], { title: '', organization: '', year: '', description: '', pdf: '' })}
 
             <h4 style={{ color: '#e8b84d', margin: '32px 0 16px' }}>Recognition ({(data.recognitions || []).length})</h4>
             {renderArrayEditor('recognitions', data.recognitions || [], [
@@ -692,7 +701,8 @@ export default function AdminPanel() {
               { key: 'organization', label: 'Organization' },
               { key: 'year', label: 'Year' },
               { key: 'description', label: 'Description', type: 'textarea' },
-            ], { title: '', organization: '', year: '', description: '' })}
+              { key: 'pdf', label: 'Certificate / PDF Link (Google Drive or /path, optional)', type: 'file' },
+            ], { title: '', organization: '', year: '', description: '', pdf: '' })}
 
             <h4 style={{ color: '#e8b84d', margin: '32px 0 16px' }}>Funded Projects ({(data.fundedProjects || []).length})</h4>
             {renderArrayEditor('fundedProjects', data.fundedProjects || [], [
@@ -701,7 +711,8 @@ export default function AdminPanel() {
               { key: 'role', label: 'Role' },
               { key: 'value', label: 'Value/Amount' },
               { key: 'description', label: 'Description', type: 'textarea' },
-            ], { title: '', funder: '', role: '', value: '', description: '' })}
+              { key: 'pdf', label: 'Document / PDF Link (Google Drive or /path, optional)', type: 'file' },
+            ], { title: '', funder: '', role: '', value: '', description: '', pdf: '' })}
 
             <h4 style={{ color: '#e8b84d', margin: '32px 0 16px' }}>Editorial Roles ({(data.professionalActivities.editorial || []).length})</h4>
             {renderArrayEditor('professionalActivities.editorial', data.professionalActivities.editorial || [], [
@@ -727,6 +738,66 @@ export default function AdminPanel() {
             <h3>🤝 Associations & Memberships</h3>
             <p>Manage associations and memberships. You can add a certificate using a <strong>Google Drive share link</strong> (set to "Anyone with the link can view") or a local path in <code>/public/Associations/</code>.</p>
             {renderCategoryEditor('associations', ASSOCIATION_FIELDS, emptyOf(ASSOCIATION_FIELDS), 'Association')}
+          </>
+        )}
+
+        {/* COLLABORATIONS */}
+        {activeTab === 'collaborations' && (
+          <>
+            <h3>🌐 Collaborations</h3>
+            <p>Manage your academic &amp; institutional collaborations section, areas of collaboration, and CTA banner.</p>
+            <div className="admin-field">
+              <label>HEADLINE</label>
+              <input
+                value={data.collaborations?.headline || ''}
+                onChange={e => mutate(d => { d.collaborations = d.collaborations || {}; d.collaborations.headline = e.target.value; })}
+              />
+            </div>
+            <div className="admin-field">
+              <label>SUBTITLE</label>
+              <textarea
+                rows={3}
+                value={data.collaborations?.subtitle || ''}
+                onChange={e => mutate(d => { d.collaborations = d.collaborations || {}; d.collaborations.subtitle = e.target.value; })}
+              />
+            </div>
+
+            <h4 style={{ color: '#e8b84d', margin: '28px 0 14px' }}>Institutional &amp; Academic Collaborations ({(data.collaborations?.institutions || []).length})</h4>
+            {renderArrayEditor('collaborations.institutions', data.collaborations?.institutions || [], [
+              { key: 'name', label: 'Institution / Organization Name' },
+              { key: 'role', label: 'Role / Collaboration Details (optional)', type: 'textarea' },
+            ], { name: '', role: '' }, '+ Add Collaboration')}
+
+            <h4 style={{ color: '#e8b84d', margin: '28px 0 14px' }}>Areas of Collaboration ({(data.collaborations?.areas || []).length})</h4>
+            {renderArrayEditor('collaborations.areas', data.collaborations?.areas || [], [
+              { key: 'title', label: 'Area of Collaboration' },
+            ], { title: '' }, '+ Add Area')}
+
+            <h4 style={{ color: '#e8b84d', margin: '28px 0 14px' }}>Call-To-Action Banner</h4>
+            <div className="admin-grid">
+              <div className="admin-field">
+                <label>CTA TITLE</label>
+                <input
+                  value={data.collaborations?.ctaTitle || ''}
+                  onChange={e => mutate(d => { d.collaborations = d.collaborations || {}; d.collaborations.ctaTitle = e.target.value; })}
+                />
+              </div>
+              <div className="admin-field">
+                <label>CTA BUTTON TEXT</label>
+                <input
+                  value={data.collaborations?.ctaButtonText || ''}
+                  onChange={e => mutate(d => { d.collaborations = d.collaborations || {}; d.collaborations.ctaButtonText = e.target.value; })}
+                />
+              </div>
+              <div className="admin-field" style={{ gridColumn: '1 / -1' }}>
+                <label>CTA DESCRIPTION</label>
+                <textarea
+                  rows={2}
+                  value={data.collaborations?.ctaDescription || ''}
+                  onChange={e => mutate(d => { d.collaborations = d.collaborations || {}; d.collaborations.ctaDescription = e.target.value; })}
+                />
+              </div>
+            </div>
           </>
         )}
 
@@ -788,12 +859,13 @@ export default function AdminPanel() {
         {activeTab === 'news' && (
           <>
             <h3>📰 Recent News</h3>
-            <p>Shown in the Recent News section at the end of the website. Latest news goes on top. You can add an optional image using a Google Drive share link.</p>
+            <p>Shown in the Recent News section at the end of the website. Latest news goes on top. You can add an optional image and/or full paper PDF link using Google Drive share links (set to "Anyone with the link can view").</p>
             {renderArrayEditor('recentNews', data.recentNews || [], [
               { key: 'title', label: 'Title' },
               { key: 'description', label: 'Description', type: 'textarea' },
               { key: 'image', label: 'Image Link (Google Drive or direct URL, optional)', type: 'file' },
-            ], { title: '', description: '', image: '' })}
+              { key: 'pdf', label: 'Paper / News PDF Link (Google Drive or direct PDF URL, optional)', type: 'file' },
+            ], { title: '', description: '', image: '', pdf: '' })}
           </>
         )}
 
