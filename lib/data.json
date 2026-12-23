@@ -1508,12 +1508,12 @@
   "achievements": [
     {
       "id": "ach1",
-      "value": "24",
+      "value": "26",
       "label": "Research Papers"
     },
     {
       "id": "ach2",
-      "value": "210+",
+      "value": "220+",
       "label": "Citations"
     },
     {
