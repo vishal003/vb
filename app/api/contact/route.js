@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 
 export async function POST(req) {
   try {
-    const { name, email, phone, subject, message } = await req.json();
+    const { name, email, phone, subject, role, message } = await req.json();
 
     if (!name || !email || !message) {
       return NextResponse.json({ error: 'Name, email, and message are required.' }, { status: 400 });
@@ -28,6 +28,7 @@ You have received a new message from your portfolio contact form.
 Name: ${name}
 Email: ${email}
 Phone: ${phone || 'N/A'}
+I am a: ${role || 'N/A'}
 Subject: ${subject || 'N/A'}
 
 Message:
@@ -41,6 +42,7 @@ ${message}
     <tr><td style="padding: 10px; border: 1px solid #ddd; background: #f9f9f9; width: 120px;"><strong>Name</strong></td><td style="padding: 10px; border: 1px solid #ddd;">${name}</td></tr>
     <tr><td style="padding: 10px; border: 1px solid #ddd; background: #f9f9f9;"><strong>Email</strong></td><td style="padding: 10px; border: 1px solid #ddd;">${email}</td></tr>
     <tr><td style="padding: 10px; border: 1px solid #ddd; background: #f9f9f9;"><strong>Phone</strong></td><td style="padding: 10px; border: 1px solid #ddd;">${phone || 'N/A'}</td></tr>
+    <tr><td style="padding: 10px; border: 1px solid #ddd; background: #f9f9f9;"><strong>I am a</strong></td><td style="padding: 10px; border: 1px solid #ddd;">${role || 'N/A'}</td></tr>
     <tr><td style="padding: 10px; border: 1px solid #ddd; background: #f9f9f9;"><strong>Subject</strong></td><td style="padding: 10px; border: 1px solid #ddd;">${subject || 'N/A'}</td></tr>
   </table>
   <h3 style="margin-top: 30px;">Message:</h3>

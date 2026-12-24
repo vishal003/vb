@@ -151,8 +151,20 @@ export default function AdminPanel() {
   };
 
   // ── Array items (objects with an id). New items go to the top so the latest shows first. ──
+  const ensureArrayAt = (obj, path) => {
+    const keys = path.split('.');
+    let cur = obj;
+    for (let i = 0; i < keys.length - 1; i++) {
+      if (!cur[keys[i]] || typeof cur[keys[i]] !== 'object') cur[keys[i]] = {};
+      cur = cur[keys[i]];
+    }
+    const last = keys[keys.length - 1];
+    if (!Array.isArray(cur[last])) cur[last] = [];
+    return cur[last];
+  };
+
   const addItem = (sectionKey, template) => {
-    mutate(d => { getAt(d, sectionKey).unshift({ ...template, id: genId(sectionKey.replace(/\./g, '_')) }); });
+    mutate(d => { ensureArrayAt(d, sectionKey).unshift({ ...template, id: genId(sectionKey.replace(/\./g, '_')) }); });
     showToast('✅ Item added at the top. Click Commit to apply to live site.');
   };
 

@@ -21,6 +21,7 @@ export default function Contact() {
       email: formData.get('Email'),
       phone: formData.get('Phone'),
       subject: formData.get('Subject'),
+      role: formData.get('Role'),
       message: formData.get('Message'),
     };
 
@@ -154,6 +155,15 @@ export default function Contact() {
             <div className="contact-form-row">
               <input type="text" name="Phone" placeholder="Your Phone Number" disabled={loading} className="contact-input" />
               <input type="text" name="Subject" placeholder="Your Subject" disabled={loading} className="contact-input" />
+            </div>
+            <div className="contact-field-group">
+              <label htmlFor="contact-role" className="contact-field-label">I am a</label>
+              <select id="contact-role" name="Role" defaultValue="College or institution" disabled={loading} className="contact-input contact-select">
+                <option value="College or institution">College or institution</option>
+                <option value="Business">Business</option>
+                <option value="Student">Student</option>
+                <option value="Entrepreneur">Entrepreneur</option>
+              </select>
             </div>
             <textarea name="Message" placeholder="Write Message*" required rows="6" disabled={loading} className="contact-input contact-textarea"></textarea>
             <button type="submit" disabled={loading} className="contact-submit-btn">
