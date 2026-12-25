@@ -1986,39 +1986,39 @@
     "subtitle": "Dr. Vishal Sahebrao Badgujar actively collaborates with academic institutions, universities, professional bodies, and industry ecosystems to advance engineering education, research, and student innovation.",
     "institutions": [
       {
+        "name": "Ramrao Adik Institute of Technology (RAIT)- D. Y. Patil University",
+        "role": "Invited Resource Person for Winter Training Programme \"DevOps and Cloud\" Sponsored by ACM RAIT Chapter.",
+        "id": "collaborations_institutions_1798205738086_16f69"
+      },
+      {
         "id": "col1",
-        "name": "A.P. Shah Institute of Technology (APSIT), Thane",
-        "role": "Assistant Professor (IT Dept.), Red Hat Academy Coordinator, DevOps Club & NPTEL Local Chapter SPOC"
+        "name": "A. P. Shah Institute of Technology (APSIT), Thane",
+        "role": "Assistant Professor (IT Dept.), Red Hat Academy Coordinator, R & D Department Coordinator"
       },
       {
         "id": "col2",
         "name": "University of Mumbai",
-        "role": "Paper Setter, External Examiner & Evaluator, and Avishkar Research Project Mentor"
+        "role": "Paper Setter, External Examiner & Evaluator, and Aavishkar Research Project Mentor and Judge"
       },
       {
         "id": "col3",
         "name": "Fr. Conceicao Rodrigues College of Engineering (CRCE), Bandra",
-        "role": "Invited Speaker — ISTE Approved STTP on Deployment & Workflow Automation"
+        "role": "Invited Expert Speaker — ISTE Approved STTP on \"Deployment & Workflow Automation\""
       },
       {
         "id": "col4",
         "name": "Vidyalankar Institute of Technology (VIT), Pune",
-        "role": "Expert Talk — CSI Pune Chapter Approved Session on Cloud Security & Careers"
+        "role": "Invited Expert Speaker — CSI Pune Chapter Approved Session on \"Cloud Security & Careers\""
       },
       {
         "id": "col5",
         "name": "Padmabhushan Vasantdada Patil Pratishthan's College of Engineering (PVPPCOE), Sion",
-        "role": "Former Assistant Professor & Invited Expert Speaker on SDG Project Mapping"
-      },
-      {
-        "id": "col6",
-        "name": "Vishwakarma University, Pune",
-        "role": "Former Assistant Professor — Department of Computer Engineering"
+        "role": " Invited Expert Speaker on \"SDG Project Mapping\""
       },
       {
         "id": "col7",
-        "name": "Red Hat Academy & Blue Prism / EduSkills",
-        "role": "Certified Program Educator, Learning Community Ambassador & RPA Educator"
+        "name": "Red Hat Academy & Blue Prism Eduskills ",
+        "role": "Certified Program Educator, Red Hat Learning Community Ambassador & Blue Prism RPA Educator"
       },
       {
         "id": "col8",
@@ -2028,12 +2028,16 @@
     ],
     "areas": [
       {
+        "title": "Industry & Curriculum Advisory Contribution",
+        "id": "collaborations_areas_1798206113262_0jpu7"
+      },
+      {
         "id": "area1",
-        "title": "AI, Machine Learning & Cyber Security Workshops"
+        "title": "Faculty Development Programs (FDPs) & STTPs Organization / Speaker"
       },
       {
         "id": "area2",
-        "title": "Faculty Development Programs (FDPs) & STTPs"
+        "title": "AI, Machine Learning & Cyber Security Workshops"
       },
       {
         "id": "area3",
@@ -2041,15 +2045,15 @@
       },
       {
         "id": "area4",
-        "title": "Joint Research, Publications & Patent Guidance"
+        "title": "Joint Research, Publications, Patent, Copyright, IPR Collaborations and Guidance"
       },
       {
         "id": "area5",
-        "title": "UG Project Mentoring & Hackathon Evaluation"
+        "title": "UG,PG and PPG- PhD Process and Guidance, Project Mentoring & Hackathon Evaluation"
       },
       {
         "id": "area6",
-        "title": "Guest Lectures, Expert Talks & Curriculum Advisory"
+        "title": "Guest Lectures, Expert Talks , Session Chairs, Reviewers, Editors"
       }
     ],
     "ctaTitle": "Partner with Dr. Vishal Sahebrao Badgujar",
